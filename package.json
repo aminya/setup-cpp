@@ -90,7 +90,7 @@
     "cross-spawn": "^7.0.6",
     "cspell": "^9.0.0",
     "diagnostics_channel": "^1.1.0",
-    "dprint": "^0.65.0",
+    "dprint": "^0.66.0",
     "envosman": "workspace:*",
     "escape-path-with-spaces": "^1.0.2",
     "escape-quotes": "^1.0.2",
